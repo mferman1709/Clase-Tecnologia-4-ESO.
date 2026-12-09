@@ -27,6 +27,27 @@ Las NTC son resistencias que disminuyen su valor cuando aumenta la temperatura, 
 
 Por último, las LDR son resistencias que reaccionan a la cantidad de luz que reciben. Cuando hay mucha iluminación, su resistencia disminuye, mientras que en la oscuridad aumenta. Se utilizan en farolas automáticas, alarmas y sistemas que encienden o apagan luces dependiendo de la iluminación.
 
+# Condensadores #
+¿Para qué sirve?
+Los condensadores son componentes electrónicos que permiten almacenar energía eléctrica durante un tiempo y devolverla al circuito cuando es necesario. También ayudan a mantener estable el voltaje, filtrar señales eléctricas y reducir las variaciones de tensión que pueden afectar al funcionamiento de los circuitos.
+
+Funcionamiento interno
+Un condensador está formado por dos placas metálicas separadas por un material aislante llamado dieléctrico. Cuando se conecta a una fuente de alimentación, cada placa acumula cargas eléctricas opuestas, generando un campo eléctrico entre ellas. Así consigue almacenar energía y liberarla cuando el circuito lo necesita. La capacidad de almacenamiento de un condensador se mide en faradios (F).
+
+Pruebas
+1,46” 1,51” 1,56” 1,62” 1,60” 1,53”
+
+Media: 1,55"
+
+Algunas aplicaciones de uso
+Los condensadores están presentes en muchos aparatos electrónicos, como ordenadores, televisores, radios, cargadores y electrodomésticos. Se utilizan en las fuentes de alimentación para reducir las variaciones de voltaje, en los equipos de sonido para filtrar señales eléctricas y en algunos motores para ayudar a que arranquen y funcionen correctamente.
+
+Variedades
+Hay distintos tipos de condensadores dependiendo de los materiales con los que están fabricados. Los cerámicos son pequeños y se utilizan principalmente para eliminar interferencias y filtrar señales. Los electrolíticos pueden almacenar bastante energía y suelen encontrarse en fuentes de alimentación. Los de película están fabricados con materiales plásticos y destacan por su estabilidad. Por último, los de tantalio tienen un tamaño reducido y pueden ofrecer una capacidad de almacenamiento bastante alta.
+
+
+
+
 ## Cálculo y comprobación del valor de una resistencia
 
 Durante la práctica, el profesor nos proporcionó una resistencia y tuvimos que calcular su valor utilizando el **código de colores de las resistencias**. Después de calcular su valor, utilizamos un **potenciómetro** para comprobar si el resultado era correcto.
