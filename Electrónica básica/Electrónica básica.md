@@ -1,4 +1,4 @@
-# Resistencias fijas#
+# Resistencias fijas #
 Algunas aplicaciones de uso
 Las resistencias fijas tienen muchas aplicaciones en el mundo de la electrónica. Se pueden encontrar en aparatos que utilizamos habitualmente, como ordenadores, televisores, radios, cargadores y otros electrodomésticos. Su función principal es controlar el paso de la corriente eléctrica. También se utilizan en las luces LED para regular la corriente, en las fuentes de alimentación para ajustar el voltaje y para evitar posibles daños en otros componentes electrónicos.
 
@@ -9,9 +9,23 @@ Imagen real:
 
 <img width="470" height="340" alt="image" src="https://github.com/user-attachments/assets/128c1730-affd-40df-bd2a-734d9cbdf5ed" />
 
+# Resistencias variables #
 
+¿Para qué sirve?
+Las resistencias variables son componentes electrónicos que permiten cambiar el valor de la resistencia de un circuito. Gracias a ellas, se pueden controlar diferentes funciones, como el volumen de un aparato, la intensidad de la luz o la velocidad de algunos motores eléctricos.
 
+Funcionamiento interno
+En su interior tienen un material que ofrece resistencia al paso de la corriente y una pieza móvil llamada cursor. Al mover esta pieza, cambia la cantidad de material resistivo por la que pasa la corriente, haciendo que la resistencia aumente o disminuya. De esta manera, se puede controlar el funcionamiento de diferentes partes de un circuito electrónico.
 
+Algunas aplicaciones de uso
+Las resistencias variables se encuentran en muchos aparatos electrónicos, como radios, televisores, altavoces y lámparas regulables. Se utilizan principalmente para ajustar el volumen, cambiar el brillo de las luces o controlar la velocidad de algunos motores. También sirven para modificar señales eléctricas y realizar ajustes en distintos circuitos.
+
+Variedades
+Existen varios tipos de resistencias variables. Los potenciómetros permiten cambiar la resistencia manualmente mediante una rueda, un botón o un deslizador, y se utilizan, por ejemplo, para regular el volumen.
+
+Las NTC son resistencias que disminuyen su valor cuando aumenta la temperatura, por lo que se utilizan en sensores térmicos. Las PTC funcionan al contrario, ya que su resistencia aumenta cuando sube la temperatura y se emplean en sistemas de protección.
+
+Por último, las LDR son resistencias que reaccionan a la cantidad de luz que reciben. Cuando hay mucha iluminación, su resistencia disminuye, mientras que en la oscuridad aumenta. Se utilizan en farolas automáticas, alarmas y sistemas que encienden o apagan luces dependiendo de la iluminación.
 
 ## Cálculo y comprobación del valor de una resistencia
 
