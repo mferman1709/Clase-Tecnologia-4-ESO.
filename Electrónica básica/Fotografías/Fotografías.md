@@ -1,6 +1,8 @@
-<p align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f9a9a92c-7244-4b57-9d47-42d5b7f0264c" />
-<img width="494" height="621" alt="image" src="https://github.com/user-attachments/assets/685d1e9d-6567-43d2-b460-858835da317b" />
-</p>
+# Imágenes usadas #
 
+Todas las imágenes usadas son libres de licencia.
 
+<img width="470" height="445" alt="image" src="https://github.com/user-attachments/assets/ec2f061c-8f23-4f4f-a382-9578036dab89" />
+
+https://www.te.com/es/products/passive-active-electronic-components/resistors/through-hole-resistors.html?tab=pgp-story
 
