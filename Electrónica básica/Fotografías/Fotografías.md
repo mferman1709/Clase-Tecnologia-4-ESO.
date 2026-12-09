@@ -25,6 +25,41 @@ https://es.wikipedia.org/wiki/Archivo:Estructura_diodo_2.JPG
 
 
 
+<img width="820" height="1000" alt="image" src="https://github.com/user-attachments/assets/b58d4678-a726-45c8-82d6-51802c2a739c" />
+
+https://www.monsoybenet.com/material-electrico/herramientas-y-multimetros/diodo-led-rojo-26v-5mm-02011r-manualidades
+
+
+
+<img width="1000" height="295" alt="image" src="https://github.com/user-attachments/assets/d64f3b75-4909-4c5e-885a-bc9c82091502" />
+
+https://unicrom.com/diodo-led/
+
+
+
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/0e99c80b-e1ef-486c-804f-0403b12d7ce2" />
+
+https://acmor.org/publicaciones/qu-es-un-transistor-y-por-qu-cargamos-miles-de-millones-de-ellos-en-nuestro-bolsillo
+
+
+
+<img width="400" height="207" alt="image" src="https://github.com/user-attachments/assets/7074527e-1529-4f23-9344-804006811de8" />
+
+https://aliciadiazcobo.wordpress.com/wp-content/uploads/2018/05/apuntes-electrc3b3nica-analc3b3gica-alicia.pdf (página 9)
+
+
+
+<img width="1000" height="791" alt="image" src="https://github.com/user-attachments/assets/6977eaca-2fa8-40e1-b542-98c11397613e" />
+
+https://automatismosmundo.com/rele-vs-contactor/
+
+
+
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/6f2cd004-d91e-4b89-9975-5a94194db317" />
+
+https://lsp.global/es/understand-5-pin-relay-how-it-works-wiring/
+
+
 
 
 
