@@ -18,9 +18,13 @@ https://es.rs-online.com/web/p/condensadores-de-aluminio/1701226
 https://www.microwire.es/diodo-rectificador-1n4007-1a-1000v
 
 
-https://es.wikipedia.org/wiki/Archivo:Estructura_diodo_2.JPG
 
 <img width="612" height="434" alt="image" src="https://github.com/user-attachments/assets/7881bb02-a645-4bf8-854e-9b63855553a5" />
+
+https://es.wikipedia.org/wiki/Archivo:Estructura_diodo_2.JPG
+
+
+
 
 
 
