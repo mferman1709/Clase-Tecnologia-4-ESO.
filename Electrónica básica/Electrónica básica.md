@@ -1,3 +1,18 @@
+# Resistencias fijas#
+Algunas aplicaciones de uso
+Las resistencias fijas tienen muchas aplicaciones en el mundo de la electrónica. Se pueden encontrar en aparatos que utilizamos habitualmente, como ordenadores, televisores, radios, cargadores y otros electrodomésticos. Su función principal es controlar el paso de la corriente eléctrica. También se utilizan en las luces LED para regular la corriente, en las fuentes de alimentación para ajustar el voltaje y para evitar posibles daños en otros componentes electrónicos.
+
+Variedades
+Las resistencias fijas se pueden clasificar en varios tipos según el material y la forma en la que están fabricadas. Las de carbón son de las más sencillas y tienen un precio económico. Las de película metálica destacan por su precisión y por mantener un funcionamiento estable. Las bobinadas están formadas por un hilo metálico enrollado y se utilizan cuando es necesario soportar una mayor potencia. Por último, las resistencias SMD se caracterizan por su pequeño tamaño y porque se colocan directamente sobre las placas de los circuitos electrónicos.
+
+Imagen real:
+
+<img width="470" height="340" alt="image" src="https://github.com/user-attachments/assets/128c1730-affd-40df-bd2a-734d9cbdf5ed" />
+
+
+
+
+
 ## Cálculo y comprobación del valor de una resistencia
 
 Durante la práctica, el profesor nos proporcionó una resistencia y tuvimos que calcular su valor utilizando el **código de colores de las resistencias**. Después de calcular su valor, utilizamos un **potenciómetro** para comprobar si el resultado era correcto.
